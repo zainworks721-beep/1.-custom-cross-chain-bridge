@@ -1,0 +1,13 @@
+{
+  "name": "custom-cross-chain-bridge-relayer",
+  "version": "1.0.0",
+  "description": "Educational centralized relayer script for the custom cross-chain bridge (Assignment 21)",
+  "type": "module",
+  "scripts": {
+    "relay": "node relay.mjs"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.7",
+    "ethers": "^6.13.5"
+  }
+}
